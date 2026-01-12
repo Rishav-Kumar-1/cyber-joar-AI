@@ -1,5 +1,6 @@
+// @ts-ignore - Turf.js types issue with package.json exports
 import * as turf from '@turf/turf';
-import { MapFeature, FeatureType } from '../types';
+import { MapFeature } from '../types';
 
 /**
  * Check if two polygons overlap

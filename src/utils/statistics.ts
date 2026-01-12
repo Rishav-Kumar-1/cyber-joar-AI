@@ -1,3 +1,4 @@
+// @ts-ignore - Turf.js types issue with package.json exports
 import * as turf from '@turf/turf';
 import { MapFeature } from '../types';
 

@@ -1,4 +1,4 @@
-import { Feature, Geometry } from 'geojson';
+import { Feature } from 'geojson';
 
 /**
  * Supported drawing tool types

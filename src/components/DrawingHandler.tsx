@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useMap } from 'react-leaflet';
 import { LatLng } from 'leaflet';
+// @ts-ignore - Turf.js types issue with package.json exports
 import * as turf from '@turf/turf';
 import { useMapStore } from '../store/mapStore';
 import { DrawingTool, MapFeature, FeatureType } from '../types';

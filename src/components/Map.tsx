@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { MapContainer, TileLayer, useMap } from 'react-leaflet';
-import { LatLng, Map as LeafletMap } from 'leaflet';
+import { Map as LeafletMap } from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { DrawingHandler } from './DrawingHandler';
 import { FeatureLayer } from './FeatureLayer';
@@ -30,13 +30,13 @@ export function Map() {
 
   useEffect(() => {
     // Handle map initialization errors
-    const handleError = (error: Error) => {
-      console.error('Map initialization error:', error);
+    const handleError = (event: ErrorEvent) => {
+      console.error('Map initialization error:', event.error);
       setMapError('Failed to initialize map. Please check your connection.');
     };
 
-    window.addEventListener('error', handleError as EventListener);
-    return () => window.removeEventListener('error', handleError as EventListener);
+    window.addEventListener('error', handleError);
+    return () => window.removeEventListener('error', handleError);
   }, []);
 
   if (mapError) {

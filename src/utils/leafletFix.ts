@@ -1,5 +1,3 @@
-import L from 'leaflet';
-
 /**
  * Fix for Leaflet default icon issue in React/TypeScript
  * Leaflet requires explicit icon configuration when using bundlers
@@ -8,6 +6,7 @@ import L from 'leaflet';
  */
 
 // Uncomment and configure if you need markers:
+// import L from 'leaflet';
 // import iconUrl from 'leaflet/dist/images/marker-icon.png';
 // import iconShadowUrl from 'leaflet/dist/images/marker-shadow.png';
 // import iconRetinaUrl from 'leaflet/dist/images/marker-icon-2x.png';
